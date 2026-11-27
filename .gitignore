@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+.DS_Store
+.modal.toml
+.env
+.env.*
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
